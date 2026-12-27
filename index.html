@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wedding invitation of Ringo (Appu) and Annmary (Aami), Sunday 17 January 2027 at St. Mary's Church, Madonna Nagar, Kachery, Thrissur.">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>Ringo & Annmary | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-ribbon" aria-hidden="true"></div>
+  <header class="hero botanical">
+    <p class="verse">“What therefore God has joined together,<br>let not man separate.” <span>— Mark 10:9</span></p>
+    <p class="eyebrow">Together with their families</p>
+    <h1>Ringo <span>&</span> Annmary</h1>
+    <p class="nicknames">Appu <span>♥</span> Aami</p>
+    <div class="photo-frame">
+      <img src="assets/couple-photo.jpg" alt="Photograph of Ringo and Annmary">
+    </div>
+    <p class="invite-line">Cordially invite your prayers, presence and blessings<br>with family on the auspicious occasion of their</p>
+    <div class="wedding-script">Holy Wedding</div>
+    <a class="scroll-cue" href="#details" aria-label="Scroll to wedding details">↓</a>
+  </header>
+
+  <main>
+    <section class="family-section paper-card">
+      <p class="section-kicker">With the blessings of our families</p>
+      <div class="family-grid">
+        <div>
+          <h2>Mr. Baby M.R. (Late)<br><span>&</span><br>Mrs. Omana Baby</h2>
+          <p>Maliyekkal House, Kachery<br>Thrissur – 680005</p>
+        </div>
+        <div class="leaf-divider" aria-hidden="true">❧</div>
+        <div>
+          <h2>Mr. Shaju K.A.<br><span>&</span><br>Mrs. Linto Shaju</h2>
+          <p>Kunniyil House<br>Vimalagiri, Malayattoor</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="details-section">
+      <p class="section-kicker">The celebration</p>
+      <h2 class="section-title">A day to remember</h2>
+      <div class="date-block">
+        <span class="weekday">SUNDAY</span>
+        <strong>17</strong>
+        <span class="month">JANUARY 2027</span>
+      </div>
+      <div class="event-grid">
+        <article class="event-card">
+          <div class="event-icon">♧</div>
+          <p class="event-label">The Wedding Ceremony</p>
+          <h3>St. Mary's Church</h3>
+          <p>Madonna Nagar, Kachery</p>
+          <strong>12:05 PM</strong>
+        </article>
+        <article class="event-card">
+          <div class="event-icon">❧</div>
+          <p class="event-label">Lunch</p>
+          <h3>St. Mary's Church</h3>
+          <p>Parish Hall, Kachery<br>Thrissur</p>
+          <strong>Following the ceremony</strong>
+        </article>
+      </div>
+      <p class="family-thanks">Sharing the happiness<br><strong>Lilly Rappai</strong><br>Maliyekkal & Kalluveettil Family</p>
+    </section>
+
+    <section class="countdown-section paper-card">
+      <p class="section-kicker">Counting the moments</p>
+      <h2 class="section-title">Until we say “I do”</h2>
+      <div id="countdown" class="countdown" aria-live="polite">
+        <div><strong id="days">—</strong><span>Days</span></div>
+        <div><strong id="hours">—</strong><span>Hours</span></div>
+        <div><strong id="minutes">—</strong><span>Minutes</span></div>
+        <div><strong id="seconds">—</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="venue-section">
+      <p class="section-kicker">Join us</p>
+      <h2 class="section-title">Find the church</h2>
+      <p class="venue-address">St. Mary's Church, Madonna Nagar, Kachery, Thrissur, Kerala, India</p>
+      <div class="map-frame">
+        <iframe title="Map search for St. Mary's Church, Madonna Nagar, Kachery, Thrissur"
+          src="https://www.google.com/maps?q=St.%20Mary%27s%20Church%20Madonna%20Nagar%20Kachery%20Thrissur&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <a class="primary-button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=St.%20Mary%27s%20Church%20Madonna%20Nagar%20Kachery%20Thrissur%20Kerala">Get Directions ↗</a>
+      <p class="small-note">The map uses a Google Maps place search, not an unverified fixed GPS pin.</p>
+    </section>
+
+    <section class="rsvp-section paper-card">
+      <p class="section-kicker">Kindly respond</p>
+      <h2 class="section-title">Will you join us?</h2>
+      <p class="rsvp-intro">We would be delighted to celebrate this special day with you.</p>
+      <form id="rsvp-form">
+        <label>Your name<input name="guestName" required autocomplete="name" placeholder="Enter your name"></label>
+        <label>Will you be attending?
+          <select name="attendance" required>
+            <option value="">Please select</option>
+            <option>Yes, happily attending</option>
+            <option>Sorry, unable to attend</option>
+            <option>Maybe / Not yet confirmed</option>
+          </select>
+        </label>
+        <label>Number of guests<input name="guestCount" type="number" min="1" max="30" value="1" required></label>
+        <label>Mobile number (optional)<input name="mobile" type="tel" autocomplete="tel" placeholder="Your mobile number"></label>
+        <label>Special message (optional)<textarea name="message" rows="3" placeholder="Write a message for the couple"></textarea></label>
+        <button class="primary-button" type="submit">Prepare RSVP on WhatsApp</button>
+      </form>
+      <p id="rsvp-status" class="small-note" role="status">Your response is prepared as a WhatsApp message. This version does not store RSVP submissions online.</p>
+    </section>
+
+    <section class="share-section">
+      <p class="section-kicker">Share the joy</p>
+      <h2 class="section-title">Celebrate with us</h2>
+      <p>Share this invitation with family and friends.</p>
+      <button id="share-button" class="primary-button" type="button">Share Invitation on WhatsApp</button>
+      <p class="small-note">Once the site is published, the share message will include its public URL.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-leaf">❧</div>
+    <p>With love and gratitude</p>
+    <strong>Ringo & Annmary</strong>
+    <small>17 · 01 · 2027</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
